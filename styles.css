@@ -1,0 +1,283 @@
+
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f3eb;
+    color: #4b4038;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #75482f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+/* Menú de navegación */
+.menu {
+    background-color: #d48759;
+    text-align: center;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+/* Contenido principal */
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+/* Presentación del evento */
+.presentacion {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.presentacion h2 {
+    color: #75482f;
+    font-size: 28px;
+}
+
+.presentacion p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.presentacion img {
+    width: 230px;
+    max-width: 100%;
+    display: block;
+    margin: 20px auto 0;
+    border-radius: 5px;
+}
+
+/* Secciones de información */
+.actividades, .informacion, .donaciones, .contacto,
+.voluntariado {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #75482f;
+}
+
+li {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+/* Sección de donaciones */
+.donaciones {
+    background-color: #f0dfce;
+}
+
+/* Sección de voluntariado */
+.voluntariado p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.voluntariado h3 {
+    color: #75482f;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Galería de fotografías */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.galeria img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Sección de audio */
+.recurso-audio,
+.recurso-video {
+    margin-top: 30px;
+}
+
+.recurso-audio audio {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Sección de video */
+.recurso-video video {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 15px auto 0;
+    border-radius: 8px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #75482f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media screen and (max-width: 1024px) {
+    main {
+        width: 90%;
+    }
+
+    .encabezado h1 {
+        font-size: 28px;
+    }
+
+    .menu a {
+        margin: 10px;
+    }
+}
+
+/* Adaptación para tabletas */
+@media screen and (max-width: 768px) {
+    main {
+        width: 92%;
+    }
+
+    .presentacion {
+        padding: 20px;
+    }
+
+    .presentacion h2 {
+        font-size: 25px;
+    }
+
+    .menu {
+        padding: 12px;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeria img {
+        height: 200px;
+    }
+}
+
+/* Adaptación para celulares */
+@media screen and (max-width: 480px) {
+    .encabezado {
+        padding: 20px 10px;
+    }
+
+    .encabezado h1 {
+        font-size: 24px;
+    }
+
+    .encabezado p {
+        font-size: 14px;
+    }
+
+    .menu {
+        padding: 10px;
+    }
+
+    .menu a {
+        display: block;
+        margin: 12px 0;
+        font-size: 15px;
+    }
+
+    main {
+        width: 92%;
+        margin: 15px auto;
+    }
+
+    .presentacion,
+    .actividades,
+    .informacion,
+    .donaciones,
+    .contacto,
+    .voluntariado {
+        padding: 17px;
+        margin-bottom: 15px;
+    }
+
+    .presentacion h2 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .presentacion p,
+    .informacion p,
+    .donaciones p,
+    .contacto p,
+    .voluntariado p {
+        font-size: 14px;
+    }
+
+    .presentacion img {
+        width: 200px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria img {
+        height: auto;
+        max-height: 300px;
+    }
+
+    .voluntariado h3 {
+        font-size: 17px;
+    }
+
+    li {
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
